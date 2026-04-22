@@ -1,4 +1,4 @@
-app = "ufogram-frontend"
+
 
 [build]
   dockerfile = "./Dockerfile"
